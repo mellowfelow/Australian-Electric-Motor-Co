@@ -131,7 +131,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/surron-ultra-bee-hp-road-adr.webp'],
     shortDescription: 'High-power road-legal electric dirt bike with 74V 60Ah powerpack, 21kW Turbo-mode peak power, and 511Nm torque. Fully ADR road registerable, dispatched Australia-wide from Sydney.',
-    description: 'The Surron Ultra Bee HP Road takes the Ultra Bee platform and adds a larger 74V 60Ah powerpack and a Turbo power mode unlocking 21kW peak output, for riders who want full-size motocross performance in a fully road-registerable package. Fitted with dual-sport road gear, mirrors, indicators and horn, it is ADR compliant and road registerable across all Australian states (QLD, NSW, VIC, WA, SA, TAS, NT) — commute through the week, then head straight to the trails on the weekend.',
+    description: 'The Surron Ultra Bee HP Road takes the Ultra Bee platform and adds a larger 74V 60Ah powerpack and a Turbo power mode unlocking 21kW peak output, for riders who want full-size motocross performance without giving up a number plate. It carries the same ADR-compliant road gear — lights, mirrors, indicators, horn — as our standard Ultra Bee Road, built for riders stepping up from the 12.5kW model who want more headroom on the highway and on the hills.',
   },
   {
     slug: 'surron-hyper-bee',
