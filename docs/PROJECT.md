@@ -58,7 +58,7 @@ Empty categories with no stock yet (excluded from current keyword targeting — 
 
 ## 5. Forms & payments
 - **Provider:** `web3forms` (`FORMS.provider`). **Key is `'pending'`** — forms fall back cleanly to
-  the thank-you page but deliver no email. WhatsApp (+61 480 031 899) is the only live order channel
+  the thank-you page but deliver no email. WhatsApp (+61 480 812 034) is the only live order channel
   until a real key is set.
 - **Payment:** 10% crypto (BTC/USDT), Pay in 4, Direct Bank Transfer, PayID.
 
