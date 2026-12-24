@@ -33,8 +33,8 @@ export const SITE = {
 
 export const CONTACT = {
   email: 'riders@australianelectricmotorco.com.au',
-  phone: '+61 480 812 034',
-  whatsapp: '+61 480 812 034',
+  phone: '+61 480 811 308',
+  whatsapp: '+61 480 811 308',
   address: 'Unit 3, 42 Enterprise Circuit, Prestons, NSW 2170',
   hq: 'Sydney, New South Wales, Australia',
   state: 'NSW',
@@ -91,9 +91,9 @@ export const FORMS = {
 
 export const CHAT = {
   channels: [
-    { type: 'whatsapp', value: '+61 480 812 034' },
+    { type: 'whatsapp', value: '+61 480 811 308' },
     { type: 'email', value: 'riders@australianelectricmotorco.com.au' },
-    { type: 'phone', value: '+61 480 812 034' },
+    { type: 'phone', value: '+61 480 811 308' },
   ],
 };
 
