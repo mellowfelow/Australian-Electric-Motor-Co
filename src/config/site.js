@@ -17,6 +17,7 @@ export const SITE = {
   target: 'vercel',
   primaryColor: '#8C4A2F',        // Outback Ochre / Terracotta Rust with warm copper & dark titanium
   gscVerification: '7T6hiozaMuODPNL1l_tOhkodnSAr58CI7Ck_58URHBM',
+  merchantCenterVerification: 'jXY7f1k5bNMqDyVrIkr8gGWloCkLqP7XxfXMJh_ROMs',
   // GA4 Measurement ID (G-XXXXXXXXXX). Set NEXT_PUBLIC_GA_ID in Vercel →
   // Settings → Environment Variables (all environments) once the GA4 property
   // exists, then redeploy. Empty = no analytics tag rendered.

@@ -67,6 +67,9 @@ export default function RootLayout({
   return (
     <html lang={SITE.locale || 'en-AU'} className="scroll-smooth">
       <head>
+        {SITE.merchantCenterVerification && (
+          <meta name="google-site-verification" content={SITE.merchantCenterVerification} />
+        )}
         {/* Agent-Ready WebMCP Client Context Loader */}
         <script src="/js/webmcp.js" defer></script>
         {/* ARD (Agentic Resource Discovery) capability manifest */}
