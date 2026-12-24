@@ -1956,6 +1956,449 @@ For technical, low-speed climbing, an electric enduro bike's instant torque and 
       },
     ],
   },
+
+  // ---- Batch 6 — 10 new SEO-optimized posts targeting fresh keyword gaps (Dec 2026)
+  {
+    slug: 'surron-vs-talaria-vs-stark-varg',
+    title: 'Sur-Ron vs Talaria vs Stark VARG: Which Electric Dirt Bike Wins?',
+    excerpt: 'Head-to-head comparison of the three most popular electric dirt bike brands in Australia — power, range, price and ride feel explained.',
+    category: 'E-Moto Performance',
+    date: '2026-12-20',
+    readTime: '7 min read',
+    image: '/images/home/cat-full-size-motocross.webp',
+    content: `Choosing between Sur-Ron, Talaria and Stark Future is the question every serious electric dirt bike buyer in Australia eventually lands on. All three brands take fundamentally different approaches to electric off-road performance, and the right one depends on how and where you ride.
+
+### Power & Performance
+The [Stark VARG](/brands/stark-future/) sits in a class of its own with up to 80 horsepower — genuine 450cc motocross-level output from a pure electric drivetrain. [Sur-Ron](/brands/surron/) models like the Light Bee X and Ultra Bee target the 5–12kW range, delivering strong trail and light enduro performance. [Talaria](/brands/talaria/) sits in a similar bracket with the Sting R and XXX models offering competitive mid-range torque and refined throttle mapping.
+
+### Battery & Range
+Stark VARG packs the largest factory battery at 6kWh, giving roughly 1–2 hours of hard motocross riding. Sur-Ron and Talaria both run 60V–72V architectures with factory batteries in the 2–3.5kWh range — expect 50–90km of mixed trail riding depending on terrain and throttle use. Both brands accept [high-capacity aftermarket batteries](/shop/high-capacity-batteries/) for extended range.
+
+### Price Point
+Sur-Ron and Talaria compete in the sub-$10,000 bracket for their core models, making them accessible entry points. The Stark VARG commands a premium above $15,000, reflecting its MX-grade chassis, suspension and motor output.
+
+### Build Quality & Parts Availability
+Sur-Ron has the largest aftermarket ecosystem in Australia — [controllers](/shop/controllers-electronics/), [suspension](/shop/suspension-steering/), [brakes](/shop/brakes-rotors/) and [wheels](/shop/wheel-sets-tyres/) are readily available. Talaria is catching up with growing parts support. Stark is newer to the Australian market with factory-direct parts.
+
+### Which Should You Buy?
+Trail riding and farm use on a budget? Sur-Ron or Talaria. Serious motocross or the absolute best electric performance available? Stark VARG. Compare specific models side by side with our [Compare tool](/compare/).`,
+    faq: [
+      {
+        question: 'Is a Sur-Ron or Talaria better for trail riding in Australia?',
+        answer: 'Both perform well on Australian trails. Sur-Ron has a larger aftermarket parts ecosystem, while Talaria offers refined throttle mapping and competitive mid-range torque. Test-ride both if possible.',
+      },
+      {
+        question: 'Is the Stark VARG worth the extra money over a Sur-Ron?',
+        answer: 'If you ride motocross tracks regularly and want 450cc-equivalent performance, yes — the VARG delivers 80hp and a full MX chassis. For trail and recreational riding, a Sur-Ron or Talaria offers excellent value.',
+      },
+      {
+        question: 'Which electric dirt bike brand has the best resale value in Australia?',
+        answer: 'Sur-Ron currently holds the strongest resale value due to its established reputation, large owner community and readily available parts.',
+      },
+    ],
+  },
+  {
+    slug: 'electric-dirt-bike-for-farm-use-australia',
+    title: 'Electric Dirt Bikes for Farm Use: Why Australian Farmers Are Switching',
+    excerpt: 'How electric dirt bikes and utility e-motos are replacing petrol quad bikes on Australian farms — noise, fire risk, maintenance and running costs compared.',
+    category: 'Off-Grid Touring',
+    date: '2026-12-20',
+    readTime: '6 min read',
+    image: '/images/home/cat-utility-farm-e-bikes.webp',
+    content: `Australian farmers and station managers are increasingly switching from petrol quad bikes and old two-stroke farm bikes to electric alternatives. The reasons are practical, not ideological — electric dirt bikes and [utility e-motos](/shop/utility-farm-e-bikes/) solve real problems on working properties.
+
+### Zero Fire Risk from Hot Exhausts
+In fire-prone Australian bush and grassland, a petrol exhaust header hot enough to ignite dry grass is a genuine liability. Electric dirt bikes have no exhaust, no catalytic converter and no hot engine surfaces — a meaningful safety advantage during fire ban season and on properties surrounded by dry paddock.
+
+### Silent Stock Work
+Mustering cattle, checking fences and moving between paddocks silently means less stress on livestock. Electric motors produce only tyre and chain noise, letting riders approach animals and work areas without spooking stock.
+
+### Minimal Maintenance
+No engine oil, no oil filters, no air filters clogging with red bull-dust, no spark plugs, no carburettor jets. Farm bikes take a beating and sit idle for weeks between uses — an electric drivetrain handles both better than a petrol engine that needs regular servicing to stay reliable.
+
+### Charging on Solar
+Many Australian farms already run rooftop or ground-mounted solar. Charging an electric dirt bike from a [fast charger](/shop/fast-chargers/) plugged into existing solar infrastructure makes the running cost effectively zero. See our guide to [off-grid charging](/blog/charging-electric-dirt-bikes-off-grid/) for portable setups.
+
+### Which Models Suit Farm Use?
+Our [Utility & Farm E-Bikes](/shop/utility-farm-e-bikes/) range is purpose-built for property work. For lighter farm duties and paddock hopping, the [UBCO 2X2](/brands/ubco/) dual-motor platform handles rough ground, gates and loading ramps with ease.`,
+    faq: [
+      {
+        question: 'Can an electric dirt bike replace a quad bike on a farm?',
+        answer: 'For most paddock work, fence checks and stock mustering, yes. Electric dirt bikes handle rough ground well, run silently for stock work, and cost far less to maintain. For heavy towing or carrying large loads, a purpose-built utility e-moto or side-by-side may be better suited.',
+      },
+      {
+        question: 'How do you charge an electric farm bike in a remote paddock?',
+        answer: 'Most farmers charge from shed power or rooftop solar. For remote use, a 2000W inverter on a ute auxiliary battery or a portable solar blanket setup can recharge a bike in 2-3 hours.',
+      },
+    ],
+  },
+  {
+    slug: 'electric-dirt-bike-maintenance-guide',
+    title: 'Electric Dirt Bike Maintenance: The Complete Australian Guide',
+    excerpt: 'Everything you need to maintain an electric dirt bike in Australia — chain, brakes, tyres, battery care and seasonal checks in one place.',
+    category: 'E-Moto Performance',
+    date: '2026-12-21',
+    readTime: '6 min read',
+    image: '/images/products/sur-ron-chain-plus-sprocket-kit.webp',
+    content: `One of the biggest advantages of an electric dirt bike is how little maintenance it needs compared to a petrol machine. No engine oil, no air filter, no spark plugs, no valve adjustments. But "less maintenance" is not "no maintenance" — here is what actually needs attention and how often.
+
+### Chain & Sprocket
+The chain and [sprocket kit](/shop/sprockets-chains/) is the single most important wear item. Clean and lube after every ride (or every second ride in dry conditions). Check tension regularly — a loose chain wears sprockets faster and can derail. Replace when stretch exceeds the manufacturer's limit.
+
+### Brakes
+Check brake pad thickness before every ride. Electric dirt bikes use regenerative braking in addition to mechanical [disc brakes](/shop/brakes-rotors/), so pads can last longer than on a petrol bike — but inspect them anyway. Bleed hydraulic lines annually or whenever the lever feels spongy.
+
+### Tyres & Wheels
+Tyre pressure makes a bigger difference than most riders realise. Check before every ride — Australian heat expands air, so pressures set in the morning will read higher by afternoon. Inspect tyre knobs for wear and sidewall damage. Our [wheel sets and tyres](/shop/wheel-sets-tyres/) range covers replacements.
+
+### Battery Care
+Keep the battery charged between 20% and 80% for daily storage — deep discharges and full charges held for weeks both reduce cycle life. Store in a cool, dry place away from direct sun. See our detailed [lithium battery care guide](/blog/lithium-battery-care-dirt-bike/) for more.
+
+### Suspension
+[Front forks](/shop/front-forks/) and [rear shocks](/shop/rear-shocks/) need periodic oil changes and seal inspections — typically every 50-100 hours of riding. Check for oil weeping around fork seals after dusty rides.
+
+### Controller & Wiring
+Inspect [wiring harness](/shop/wiring-harnesses/) connections periodically for corrosion, especially after wet rides or creek crossings. Keep connectors clean and apply dielectric grease to exposed terminals.
+
+### Seasonal Storage
+If storing over winter, charge the battery to 60%, disconnect it, and store it indoors. Lube the chain, inflate tyres to prevent flat spots, and cover the bike.`,
+    faq: [
+      {
+        question: 'How often should I service an electric dirt bike?',
+        answer: 'Chain cleaning and lube after every ride, brake pad check before every ride, tyre pressure before every ride. Suspension oil every 50-100 hours. Battery health check monthly. Far less than a petrol equivalent.',
+      },
+      {
+        question: 'Do electric dirt bikes need oil changes?',
+        answer: 'The motor and drivetrain do not use engine oil. Suspension forks and rear shocks still use oil and need periodic changes — typically every 50-100 hours of riding.',
+      },
+      {
+        question: 'What wears out first on an electric dirt bike?',
+        answer: 'The chain and sprockets are the most common wear items, followed by brake pads and tyres. The motor, controller and battery typically last thousands of hours with proper care.',
+      },
+    ],
+  },
+  {
+    slug: 'best-electric-dirt-bike-for-kids-australia',
+    title: 'Best Electric Dirt Bikes for Kids in Australia (2026)',
+    excerpt: 'Age-by-age guide to the best kids electric dirt bikes and balance bikes available in Australia — from toddler balance bikes to junior motocross.',
+    category: 'Buyer Guides',
+    date: '2026-12-21',
+    readTime: '7 min read',
+    image: '/images/home/cat-kids-youth-electric-dirt-bikes.webp',
+    content: `Finding the right electric dirt bike for a child means matching the bike to their age, size, confidence and riding experience — not just buying the most powerful option available. Here is a practical breakdown by age group, covering the best options we stock in Australia.
+
+### Ages 3-5: Balance Bikes (12-inch wheels)
+At this age, the goal is learning balance, not speed. Lightweight electric balance bikes with low seat heights and gentle throttle response teach kids to steer, balance and brake without the complexity of pedals or gears.
+
+Top picks: [STACYC 12eDRIVE](/shop/balance-mini-bikes/stacyc-12edrive/), [OSET 12.5 Eco](/shop/balance-mini-bikes/oset-125-eco/), [Husqvarna EE 1.12](/shop/balance-mini-bikes/husqvarna-ee-112/), [GASGAS MC-E 1.12](/shop/balance-mini-bikes/gasgas-mc-e-112-balance-bike/), [Thumpstar TSE 12L](/shop/balance-mini-bikes/thumpstar-tse-12l/).
+
+### Ages 5-8: Larger Balance & Mini Bikes (16-inch wheels)
+Kids who have mastered a 12-inch balance bike are ready to step up. 16-inch models offer more speed range, better suspension and real disc brakes.
+
+Top picks: [STACYC 16eDRIVE Brushless](/shop/balance-mini-bikes/stacyc-16edrive-brushless/), [OSET 16.0 Racing](/shop/junior-trials-youth-dirt-bikes/oset-160-racing/), [Thumpstar TSE 16](/shop/balance-mini-bikes/thumpstar-tse-16/), [GASGAS MC-E 1.16](/shop/balance-mini-bikes/gasgas-mc-e-116-balance-bike/).
+
+### Ages 8-12: Junior Dirt Bikes (18-20 inch wheels)
+This is where real dirt biking begins. Junior models have full suspension, hydraulic brakes and enough power for tracks and trails.
+
+Top picks: [STACYC 18eDRIVE](/shop/junior-trials-youth-dirt-bikes/stacyc-18edrive/), [Apollo RFN RXF E-Dirt Junior](/shop/junior-trials-youth-dirt-bikes/apollo-rfn-rxf-e-dirt-junior/), [Husqvarna EE 3](/shop/junior-trials-youth-dirt-bikes/husqvarna-ee-3/).
+
+### Ages 12-16: Youth Enduro & Trail
+Teenagers ready for real trail riding need adult-frame geometry at a reduced scale with power limiters.
+
+Top picks: [Arctic Leopard XE Cheetah Youth](/shop/junior-trials-youth-dirt-bikes/arctic-leopard-xe-cheetah-youth/), [Husqvarna EE 5](/shop/junior-trials-youth-dirt-bikes/husqvarna-ee-5/), [Kuberg Freerider](/shop/junior-trials-youth-dirt-bikes/kuberg-freerider/).
+
+### Safety Gear Is Not Optional
+Every child rider needs at minimum an [AS/NZS 1698 certified helmet](/shop/helmets/), [gloves](/shop/gloves/), [boots](/shop/boots/) and eye protection. See our [complete riding gear checklist](/blog/riding-gear-checklist-new-owners/) and [kids motorbike age guide](/blog/electric-kids-motorbikes-age-size-guide/).`,
+    faq: [
+      {
+        question: 'What age can a child start riding an electric dirt bike?',
+        answer: 'Children as young as 3 can start on a 12-inch electric balance bike like the STACYC 12eDRIVE or OSET 12.5 Eco. These have very low top speeds and gentle throttle response designed for learning balance.',
+      },
+      {
+        question: 'Are electric dirt bikes safer than petrol for kids?',
+        answer: 'Electric dirt bikes offer adjustable speed limiters, no hot exhaust to burn against, smoother and more predictable power delivery, and far less noise — all genuine safety advantages for young riders.',
+      },
+      {
+        question: 'How fast do kids electric dirt bikes go?',
+        answer: 'Balance bikes for ages 3-5 typically reach 6-13 km/h. Junior models for ages 8-12 can reach 25-45 km/h depending on the model and speed limiter setting.',
+      },
+    ],
+  },
+  {
+    slug: 'electric-dirt-bike-registration-nsw-victoria-queensland',
+    title: 'How to Register an Electric Dirt Bike in NSW, Victoria & Queensland',
+    excerpt: 'Step-by-step guide to ADR compliance and road registration for electric dirt bikes in Australia\u2019s three largest states.',
+    category: 'Rider Compliance',
+    date: '2026-12-22',
+    readTime: '6 min read',
+    image: '/images/home/cat-adr-road-legal-dirt-bikes.webp',
+    content: `Road-registering an electric dirt bike in Australia means meeting Australian Design Rules (ADR) compliance — the same federal standards that apply to any road vehicle. Here is how the process works in NSW, Victoria and Queensland, the three states where most of our customers ride.
+
+### What Makes an Electric Dirt Bike Road-Legal?
+ADR compliance covers lighting (headlight, tail light, indicators), mirrors, horn, tyres rated for road use, a speedometer, and meeting specific power and construction standards. Our [ADR Road-Legal range](/shop/adr-road-legal-dirt-bikes/) ships with these components factory-fitted.
+
+### NSW Registration Process
+1. Obtain a Compliance Plate or approval from an approved testing facility confirming ADR compliance.
+2. Get a Blue Slip (unregistered vehicle inspection) at an authorised inspection station.
+3. Present the Blue Slip, proof of identity and proof of ownership at a Service NSW centre.
+4. Pay registration fees and CTP (Green Slip) insurance.
+5. Receive your number plate and registration papers.
+
+### Victoria Registration Process
+1. Confirm ADR compliance with documentation from the manufacturer or an approved testing facility.
+2. Book a Vehicle Identity Verification (VIV) at a licensed vehicle tester.
+3. Get a roadworthy certificate (RWC) from a licensed vehicle tester.
+4. Present VIV, RWC and ownership documents at a VicRoads office or online.
+5. Pay registration fees and TAC insurance.
+
+### Queensland Registration Process
+1. Obtain ADR compliance documentation.
+2. Get a Safety Certificate from an approved inspection station.
+3. Present the Safety Certificate and ownership documents at a Queensland Transport office.
+4. Pay registration and CTP insurance fees.
+
+### Important Notes
+- Off-road-only electric dirt bikes (without ADR compliance) cannot be legally registered for road use in any state.
+- Rider licensing requirements apply — you need a motorcycle licence (or learner permit) to ride a registered electric motorcycle on public roads.
+- Power output limits for learner riders apply in all three states.
+
+For a broader overview including other states and private land riding, see our [full Australian electric dirt bike laws guide](/blog/australian-electric-dirt-bike-laws-guide/).`,
+    faq: [
+      {
+        question: 'Can I register any electric dirt bike for road use in Australia?',
+        answer: 'No — only models that meet Australian Design Rules (ADR) compliance can be road-registered. Our ADR Road-Legal range ships with the required lighting, mirrors and compliance documentation.',
+      },
+      {
+        question: 'Do I need a motorcycle licence for a road-registered electric dirt bike?',
+        answer: 'Yes. A road-registered electric motorcycle requires a motorcycle licence or learner permit in all Australian states, with the same power restrictions that apply to learner riders.',
+      },
+      {
+        question: 'How much does it cost to register an electric dirt bike in NSW?',
+        answer: 'Registration fees vary but typically include the Blue Slip inspection fee (around $42), registration fee, number plate fee, and CTP Green Slip insurance. Total first-year costs are usually $400-$700 depending on your CTP insurer.',
+      },
+    ],
+  },
+  {
+    slug: 'how-fast-do-electric-dirt-bikes-go',
+    title: 'How Fast Do Electric Dirt Bikes Go? Speed by Category Explained',
+    excerpt: 'Real-world top speeds for electric dirt bikes from kids balance bikes to full-size motocross — with the factors that affect speed in practice.',
+    category: 'E-Moto Performance',
+    date: '2026-12-22',
+    readTime: '5 min read',
+    image: '/images/home/hero-1.webp',
+    content: `"How fast does it go?" is the first question almost everyone asks about an electric dirt bike. The honest answer is that it depends on the category — a kids balance bike and a full-size motocross machine are very different animals.
+
+### Balance Bikes (Ages 3-8): 6-20 km/h
+[Balance and mini bikes](/shop/balance-mini-bikes/) are designed for learning, not speed. Most have adjustable speed limiters so parents can start slow and increase as confidence grows.
+
+### Junior & Youth Dirt Bikes (Ages 8-16): 25-55 km/h
+[Junior trials and youth models](/shop/junior-trials-youth-dirt-bikes/) deliver real dirt bike performance scaled for younger riders. Adjustable power modes let parents set appropriate limits.
+
+### Trail & Enduro (Adult): 60-90 km/h
+[Trail and mid-weight enduro bikes](/shop/trail-mid-weight-enduro/) are built for sustained riding over varied terrain. Top speed matters less than low-end torque and range on the trail — these bikes are fast enough for any trail situation.
+
+### Full-Size Motocross (Adult): 90-120+ km/h
+[Full-size motocross](/shop/full-size-motocross/) machines like the [Stark VARG](/brands/stark-future/) reach genuine motocross speeds. The VARG produces up to 80 horsepower — comparable to a petrol 450cc.
+
+### What Affects Real-World Speed?
+- **Battery charge level:** Speed drops as the battery depletes, especially in the final 20%.
+- **Rider weight:** Heavier riders see lower top speeds and more battery drain.
+- **Terrain:** Soft sand, steep climbs and mud all reduce effective speed.
+- **Tyre choice:** Knobby off-road tyres create more rolling resistance on hard surfaces.
+- **Controller settings:** Most bikes have selectable power modes. See our guide to [electric dirt bike voltage](/blog/electric-dirt-bike-voltage-explained/) for how voltage affects performance.`,
+    faq: [
+      {
+        question: 'What is the fastest electric dirt bike in Australia?',
+        answer: 'The Stark VARG is currently the fastest electric dirt bike available in Australia, with up to 80 horsepower and top speeds above 110 km/h — comparable to a petrol 450cc motocross bike.',
+      },
+      {
+        question: 'Can you limit the speed on an electric dirt bike?',
+        answer: 'Yes — most electric dirt bikes have selectable power modes or adjustable speed limiters, which is especially important for kids and junior models where parents can set appropriate speed caps.',
+      },
+    ],
+  },
+  {
+    slug: 'electric-dirt-bike-range-battery-life',
+    title: 'Electric Dirt Bike Range: How Far Can You Ride on One Charge?',
+    excerpt: 'Real-world range figures for electric dirt bikes in Australian conditions — plus the factors that drain your battery fastest.',
+    category: 'E-Moto Performance',
+    date: '2026-12-23',
+    readTime: '5 min read',
+    image: '/images/products/surron-light-bee-x-oem-battery-60v-40ah.webp',
+    content: `Range anxiety is the number one concern for riders considering an electric dirt bike. The reality is that most riders get more range than they expect — and the factors that affect range are predictable and manageable.
+
+### Typical Range by Category
+- **Balance bikes:** 1-2 hours of continuous riding (range is measured in time, not distance, since these bikes are ridden at walking-to-jogging pace).
+- **Junior dirt bikes:** 1-2 hours or 15-40 km depending on terrain.
+- **Trail & enduro (60-72V):** 50-90 km on mixed trail terrain with a standard battery. Upgrade to a [high-capacity battery](/shop/high-capacity-batteries/) for 80-140 km.
+- **Full-size motocross:** 1-2 hours of hard track riding. MX riding drains batteries faster than trail riding due to constant full-throttle acceleration.
+
+### What Drains the Battery Fastest?
+1. **Full-throttle acceleration:** Short, hard bursts use far more energy than steady cruising. This is why MX riders see shorter range than trail riders.
+2. **Hill climbing:** Sustained climbs under load are the biggest single drain. Regenerative braking on the descent recovers some energy.
+3. **Rider weight:** A heavier rider draws more current, especially on climbs and acceleration.
+4. **Soft terrain:** Sand, mud and loose surfaces require more power to maintain speed.
+5. **Headwinds:** Wind resistance matters more at higher speeds.
+6. **Cold temperatures:** Lithium batteries deliver less capacity in cold weather — relevant for early morning winter rides.
+
+### Extending Your Range
+- Use eco or low-power modes for sections that do not need full power.
+- Carry a spare battery on long rides (most Sur-Ron and Talaria models support quick battery swaps).
+- Use regenerative braking on descents where available.
+- Upgrade to a [high-capacity battery](/shop/high-capacity-batteries/) for a meaningful range increase.
+- Charge at camp with a [fast charger](/shop/fast-chargers/) and solar or inverter setup. See our [off-grid charging guide](/blog/charging-electric-dirt-bikes-off-grid/).
+
+For battery technology details, see our [battery guide](/blog/motorcycle-ebike-battery-guide/) and [lithium battery care tips](/blog/lithium-battery-care-dirt-bike/).`,
+    faq: [
+      {
+        question: 'How far can a Sur-Ron go on one charge?',
+        answer: 'A Sur-Ron Light Bee X typically achieves 50-70 km on mixed trail terrain with the standard battery. With a high-capacity aftermarket battery, 80-120 km is achievable depending on terrain and riding style.',
+      },
+      {
+        question: 'Can you swap batteries on an electric dirt bike mid-ride?',
+        answer: 'Yes — most Sur-Ron and Talaria models support quick battery swaps in a few minutes. Carrying a spare charged battery effectively doubles your range.',
+      },
+      {
+        question: 'Does regenerative braking actually extend range?',
+        answer: 'It recovers some energy on descents and during braking, but the effect is modest — typically 5-15% extra range depending on terrain. It is more useful for reducing brake wear than for meaningful range extension.',
+      },
+    ],
+  },
+  {
+    slug: 'electric-dirt-bike-weight-comparison',
+    title: 'Electric Dirt Bike Weight: How Heavy Are They Compared to Petrol?',
+    excerpt: 'Weight comparison between electric and petrol dirt bikes — why it matters for handling, transport and trail riding in Australia.',
+    category: 'E-Moto Performance',
+    date: '2026-12-23',
+    readTime: '5 min read',
+    image: '/images/home/hero-2.webp',
+    content: `Weight is one of the most common concerns from riders considering an electric dirt bike — and one of the most misunderstood. Electric dirt bikes are heavier than their petrol equivalents, but the weight behaves differently and matters less than most people assume.
+
+### How Much Do Electric Dirt Bikes Actually Weigh?
+- **Balance bikes (kids):** 7-12 kg — lighter than most pedal bikes.
+- **Junior dirt bikes:** 20-40 kg — easily manageable for children.
+- **Sur-Ron Light Bee X:** ~55 kg — lighter than most 125cc petrol trail bikes.
+- **Talaria Sting R:** ~60-70 kg — comparable to a lightweight 250cc.
+- **Stark VARG:** ~110 kg — roughly the same as a KTM 350 EXC-F, lighter than most 450cc machines.
+
+For comparison, a typical petrol 250cc motocross bike weighs 100-110 kg, and a 450cc weighs 110-115 kg (without fuel).
+
+### Why Electric Weight Feels Different
+The battery is the heaviest single component, and it sits low in the frame — typically below the seat or in the downtube. This gives electric dirt bikes a noticeably lower centre of gravity than petrol bikes, where the engine mass sits higher. The result is better low-speed stability and easier handling in tight, technical sections.
+
+### Where Weight Matters
+- **Lifting a fallen bike:** A heavier bike is harder to pick up. Practice the hip-lever technique — it works regardless of bike weight.
+- **Transport:** Check your [ute rack or carrier](/blog/dirt-bike-racks-tow-bar-carriers/) weight rating before loading. Electric bikes with high-capacity batteries can weigh more than expected.
+- **Deep sand and mud:** Extra weight sinks deeper. Lower tyre pressures help.
+
+### Where Weight Does Not Matter
+- **Trail riding:** The low centre of gravity compensates for extra kilos. Most riders report electric bikes feel lighter on the trail than their weight suggests.
+- **Jumping:** The Stark VARG weighs the same as a petrol MX bike and jumps the same.
+- **Acceleration:** Instant torque from an electric motor more than compensates for any weight penalty.
+
+Browse our full range from lightweight [balance bikes](/shop/balance-mini-bikes/) to [full-size motocross](/shop/full-size-motocross/) machines.`,
+    faq: [
+      {
+        question: 'Are electric dirt bikes heavier than petrol?',
+        answer: 'Generally yes, by 5-15 kg at comparable performance levels. However, the battery weight sits low in the frame, giving a lower centre of gravity that makes the bike feel lighter and more stable in practice.',
+      },
+      {
+        question: 'How much does a Sur-Ron Light Bee X weigh?',
+        answer: 'The Sur-Ron Light Bee X weighs approximately 55 kg with the standard battery — lighter than most 125cc petrol trail bikes and easily manageable for most adult riders.',
+      },
+    ],
+  },
+  {
+    slug: 'electric-dirt-bike-noise-levels-decibels',
+    title: 'How Loud Are Electric Dirt Bikes? Noise Levels Explained',
+    excerpt: 'Measured noise levels of electric vs petrol dirt bikes — and why quiet riding opens up trails, properties and riding times that petrol bikes cannot access.',
+    category: 'E-Moto Performance',
+    date: '2026-12-24',
+    readTime: '5 min read',
+    image: '/images/home/hero-3.webp',
+    content: `Noise is one of the strongest practical advantages of an electric dirt bike — and one that matters far more in Australia than most riders initially realise. Noise complaints have closed riding parks, restricted access to state forests, and created tensions with neighbours on rural properties.
+
+### How Quiet Are Electric Dirt Bikes?
+An electric dirt bike at full throttle produces approximately 50-75 decibels at the rider's ear — roughly equivalent to a normal conversation to a vacuum cleaner. The dominant sounds are tyre noise, chain noise and wind.
+
+A petrol 250cc motocross bike at full throttle produces 95-115 decibels — roughly 1,000 to 10,000 times louder in perceived volume. Even with a compliant exhaust, most petrol dirt bikes exceed 94dB, which is the noise limit at many Australian riding parks.
+
+### Where Quiet Riding Matters
+- **Rural properties:** Ride early mornings, late evenings or weekends without disturbing neighbours or livestock. See our guide to [electric bikes for farm use](/blog/electric-dirt-bike-for-farm-use-australia/).
+- **State forests and bush tracks:** Some trails that ban or restrict petrol bikes due to noise are accessible to electric riders.
+- **Residential areas:** Backyard riding on [kids balance bikes](/shop/balance-mini-bikes/) and [junior dirt bikes](/shop/junior-trials-youth-dirt-bikes/) without noise complaints.
+- **Wildlife areas:** Silent riding for conservation work, wildlife photography and [hunting](/shop/utility-farm-e-bikes/ubco-2x2-hunt-special-edition/).
+- **Commercial tracks:** Some parks offer extended hours or separate sessions for electric bikes due to their low noise footprint.
+
+### Does Quiet Mean Less Fun?
+No. The acceleration, the torque, the handling — the riding experience is as intense as any petrol bike. What you lose is the engine sound, which some riders miss at first. What you gain is access to places and times you could never ride a petrol machine.
+
+For the full comparison, see [Electric Dirt Bike vs Petrol](/blog/electric-dirt-bike-vs-petrol-australia/).`,
+    faq: [
+      {
+        question: 'How many decibels is an electric dirt bike?',
+        answer: 'An electric dirt bike at full throttle produces approximately 50-75 decibels — roughly the volume of a normal conversation to a vacuum cleaner. A petrol dirt bike produces 95-115 decibels.',
+      },
+      {
+        question: 'Can you ride an electric dirt bike in a residential area?',
+        answer: 'The noise level of an electric dirt bike is low enough for backyard riding without noise complaints. However, local council regulations on motorised vehicles still apply — check your area.',
+      },
+      {
+        question: 'Do motocross tracks allow electric dirt bikes?',
+        answer: 'Nearly all Australian MX tracks and ride parks welcome electric dirt bikes. Some offer extended hours or separate sessions specifically for electric riders due to the low noise footprint.',
+      },
+    ],
+  },
+  {
+    slug: 'upgrading-surron-light-bee-x-parts-guide',
+    title: 'Upgrading a Sur-Ron Light Bee X: The Best Aftermarket Parts',
+    excerpt: 'The most popular Sur-Ron Light Bee X upgrades in Australia — battery, controller, suspension, brakes and wheels ranked by impact.',
+    category: 'E-Moto Performance',
+    date: '2026-12-24',
+    readTime: '6 min read',
+    image: '/images/products/surron-light-bee-x-lbx.webp',
+    content: `The Sur-Ron Light Bee X is the most popular electric dirt bike in Australia — and one of the most upgradeable. Its modular design and large aftermarket ecosystem mean you can transform a stock Light Bee X into a genuinely competitive trail or enduro machine. Here are the upgrades that make the biggest difference, ranked by impact.
+
+### 1. High-Capacity Battery
+The single biggest upgrade. The stock Sur-Ron battery is adequate for short rides, but a [72V high-capacity battery](/shop/high-capacity-batteries/) extends range from ~50 km to 80-120+ km and delivers more sustained power output. This is the first upgrade most serious riders make.
+
+### 2. Aftermarket Controller
+An [aftermarket controller](/shop/aftermarket-controllers/) unlocks the motor's full potential — more peak power, configurable throttle curves, regenerative braking strength and programmable power modes via Bluetooth. Popular options include the EBMX X-9000 and BAC controllers.
+
+### 3. Suspension Upgrade
+The stock forks and shock are designed for light trail use. For aggressive riding, jumps or heavier riders, upgrading to quality [inverted front forks](/shop/front-forks/) and an adjustable [piggyback rear shock](/shop/rear-shocks/) transforms the ride quality and confidence.
+
+### 4. Brake Upgrade
+Stock Sur-Ron brakes are adequate for light use but fade under hard, sustained braking. A [complete brake set](/shop/complete-brake-sets/) with 4-piston calipers and [oversized rotors](/shop/oversized-rotors/) provides one-finger stopping power and eliminates fade on long descents.
+
+### 5. Wheels & Tyres
+Upgrading to full-size [21-inch front and 18-inch rear wheels](/shop/wheel-sets-tyres/) with proper MX tyres improves ground clearance, rollover capability and grip compared to the stock 19/16 setup.
+
+### 6. Sprocket & Chain
+A [CNC sprocket and racing chain kit](/shop/sprockets-chains/) improves drivetrain efficiency and longevity under higher power loads from an upgraded controller.
+
+### 7. Display & Throttle
+A sunlight-readable [TFT display](/shop/displays-throttles/) and CNC throttle improve the cockpit experience and give you real-time battery and performance data.
+
+### Build Order Recommendation
+Battery → Controller → Suspension → Brakes → Wheels → Sprocket → Display. Each upgrade builds on the previous one — a bigger battery powers a hungrier controller, which needs better suspension and brakes to handle the extra performance.
+
+Compare Sur-Ron models and upgrades with our [Compare tool](/compare/).`,
+    faq: [
+      {
+        question: 'What is the best first upgrade for a Sur-Ron Light Bee X?',
+        answer: 'A high-capacity 72V battery is the most impactful first upgrade — it extends range significantly and provides more sustained power output for trail riding.',
+      },
+      {
+        question: 'How much does it cost to fully upgrade a Sur-Ron?',
+        answer: 'A full upgrade (battery, controller, suspension, brakes, wheels) typically costs $4,000-$8,000 depending on component choices. Most riders upgrade incrementally over time rather than all at once.',
+      },
+      {
+        question: 'Does upgrading the controller void the Sur-Ron warranty?',
+        answer: 'Aftermarket controller and battery upgrades typically void the warranty on those specific components. The frame and motor warranty is generally unaffected, but check with your dealer.',
+      },
+    ],
+  },
 ];
 
 export const PAGES = {
