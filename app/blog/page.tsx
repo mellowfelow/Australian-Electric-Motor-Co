@@ -12,9 +12,6 @@ export const metadata: Metadata = withOpenGraph({
   alternates: {
     canonical: `https://${SITE.domain}/blog/`,
   },
-  other: {
-    'og:updated_time': new Date().toISOString(),
-  },
 }, '/blog/');
 
 export default function BlogIndexPage() {

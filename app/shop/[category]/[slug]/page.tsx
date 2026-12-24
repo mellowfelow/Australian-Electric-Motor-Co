@@ -67,9 +67,6 @@ export async function generateMetadata({ params }: ProductPageProps) {
       description: product.shortDescription,
       images: [{ url: product.images[0] }],
     },
-    other: {
-      'og:updated_time': new Date().toISOString(),
-    },
   };
 }
 
@@ -195,7 +192,10 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
       sku: product.slug,
       brand: {
         '@type': 'Brand',
-        name: SITE.name,
+        name: (() => {
+          const brandCat = CATEGORIES.find((c: any) => c.slug === product.brand && c.section === 'brands');
+          return brandCat ? brandCat.name : (product.brand ? product.brand.split('-').map((w: string) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ') : SITE.name);
+        })(),
       },
       offers: {
         '@type': 'Offer',

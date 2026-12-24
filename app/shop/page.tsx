@@ -20,7 +20,6 @@ export const metadata: Metadata = {
     url: `https://${SITE.domain}/shop/`,
     images: [{ url: '/images/home/hero-2.webp' }],
   },
-  other: { 'og:updated_time': new Date().toISOString() },
 };
 
 export default function ShopPage() {

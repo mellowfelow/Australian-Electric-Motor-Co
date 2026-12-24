@@ -55,7 +55,6 @@ export const metadata: Metadata = {
     follow: true,
   },
   other: {
-    'og:updated_time': new Date().toISOString(),
     'google-site-verification': SITE.gscVerification || 'pending',
   },
 };

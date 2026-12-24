@@ -19,7 +19,6 @@ export const metadata: Metadata = withOpenGraph({
   description:
     'Wholesale and bulk electric dirt bike orders for dealers, agricultural stations and fleet buyers in Australia. Apply for trade pricing.',
   alternates: { canonical: `https://${SITE.domain}/wholesale/` },
-  other: { 'og:updated_time': new Date().toISOString() },
 }, '/wholesale/');
 
 export default function WholesaleLayout({ children }: { children: React.ReactNode }) {

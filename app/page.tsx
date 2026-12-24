@@ -42,9 +42,6 @@ export const metadata = {
       'Electric dirt bike & e-dirt bike range for adults, kids & farms: motocross, enduro, road-legal, 2-year warranty, fast AU crate delivery, 10% off with crypto.',
     images: ['/images/home/hero-1.webp'],
   },
-  other: {
-    'og:updated_time': new Date().toISOString(),
-  },
 };
 
 /* ------------------------------------------------------------------ *
@@ -147,7 +144,10 @@ export default function HomePage() {
       taxID: 'ABN 97 628 671 689',
       address: {
         '@type': 'PostalAddress',
+        streetAddress: 'Unit 3, 42 Enterprise Circuit',
+        addressLocality: 'Prestons',
         addressRegion: 'NSW',
+        postalCode: '2170',
         addressCountry: 'AU',
       },
       foundingDate: BRAND.foundingYear,

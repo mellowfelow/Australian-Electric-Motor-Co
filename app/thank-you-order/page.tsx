@@ -9,9 +9,6 @@ export const metadata = {
     index: false,
     follow: true,
   },
-  other: {
-    'og:updated_time': new Date().toISOString(),
-  },
 };
 
 export default async function ThankYouOrderPage({

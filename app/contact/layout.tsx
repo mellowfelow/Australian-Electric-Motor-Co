@@ -21,7 +21,6 @@ export const metadata: Metadata = withOpenGraph({
   description:
     'Get in touch with Australian Electric Motor Co — WhatsApp, email or the enquiry form for advice on electric dirt bikes, parts, warranty and NSW workshop support.',
   alternates: { canonical: `https://${SITE.domain}/contact/` },
-  other: { 'og:updated_time': new Date().toISOString() },
 }, '/contact/');
 
 export default function ContactLayout({ children }: { children: React.ReactNode }) {

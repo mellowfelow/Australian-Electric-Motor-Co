@@ -32,9 +32,6 @@ export const metadata: Metadata = {
       'Compare the leading electric dirt bike brands with Australian factory warranties and local spare parts.',
     images: ['/images/home/hero-3.webp'],
   },
-  other: {
-    'og:updated_time': new Date().toISOString(),
-  },
 };
 
 // Rich brand engineering details to pair with CATEGORIES. `statLabel`

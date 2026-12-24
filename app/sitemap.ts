@@ -101,6 +101,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
     changeFrequency: 'weekly',
     priority: 0.9,
+    images: ((p as { images?: string[] }).images || []).map(
+      (img: string) => `${baseUrl}${img}`,
+    ),
   }));
 
   const blogRoutes: MetadataRoute.Sitemap = POSTS.map((post) => ({

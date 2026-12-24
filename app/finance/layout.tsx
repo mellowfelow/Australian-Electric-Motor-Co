@@ -19,7 +19,6 @@ export const metadata: Metadata = withOpenGraph({
   description:
     'Pay in 4 — four fortnightly instalments at 0% interest — plus asset finance on electric dirt bikes in Australia. Model your repayments in seconds.',
   alternates: { canonical: `https://${SITE.domain}/finance/` },
-  other: { 'og:updated_time': new Date().toISOString() },
 }, '/finance/');
 
 export default function FinanceLayout({ children }: { children: React.ReactNode }) {

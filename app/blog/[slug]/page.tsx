@@ -113,9 +113,6 @@ export async function generateMetadata({ params }: PostPageProps) {
       description: post.excerpt,
       images: [{ url: post.image }],
     },
-    other: {
-      'og:updated_time': new Date().toISOString(),
-    },
   };
 }
 

@@ -12,9 +12,6 @@ export const metadata: Metadata = withOpenGraph({
   alternates: {
     canonical: `https://${SITE.domain}/about/`,
   },
-  other: {
-    'og:updated_time': new Date().toISOString(),
-  },
 }, '/about/');
 
 export default function AboutPage() {
@@ -35,10 +32,11 @@ export default function AboutPage() {
     taxID: `ABN ${LEGAL.abn}`,
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'Sydney',
+      streetAddress: 'Unit 3, 42 Enterprise Circuit',
+      addressLocality: 'Prestons',
       addressRegion: 'NSW',
-      postalCode: '2000',
-      addressCountry: 'Australia',
+      postalCode: '2170',
+      addressCountry: 'AU',
     },
     sameAs: BRAND.sameAs,
   };

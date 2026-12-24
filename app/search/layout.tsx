@@ -11,7 +11,6 @@ export const metadata: Metadata = withOpenGraph({
     'Search the Australian Electric Motor Co catalogue — electric dirt bikes, batteries, chargers, upgrades, riding gear and accessories.',
   alternates: { canonical: `https://${SITE.domain}/search/` },
   robots: { index: false, follow: true },
-  other: { 'og:updated_time': new Date().toISOString() },
 }, '/search/');
 
 export default function SearchLayout({ children }: { children: React.ReactNode }) {

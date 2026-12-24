@@ -13,9 +13,6 @@ export const metadata: Metadata = withOpenGraph({
   alternates: {
     canonical: `https://${SITE.domain}/compare/`,
   },
-  other: {
-    'og:updated_time': new Date().toISOString(),
-  },
 }, '/compare/');
 
 const toItem = (p: any): CompareItem => ({

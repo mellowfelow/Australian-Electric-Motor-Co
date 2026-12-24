@@ -817,7 +817,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/husqvarna-ee-112.webp'],
     shortDescription: '12-inch entry e-balance bike for toddlers aged 3-5 with composite wheels and non-marking rubber tires. The lightest electric balance bike in the Husqvarna range.',
-    description: 'The lightest electric balance bike in the Husqvarna range. Perfect for backyard grass, footpaths, and pump tracks.',
+    description: 'The lightest electric balance bike in the Husqvarna range. Perfect for backyard grass, footpaths, and pump tracks. Ideal first e-bike for toddlers aged 3-5.',
   },
 
   // 7. GASGAS (5 models)
@@ -923,7 +923,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/gasgas-mc-e-116-balance-bike.webp'],
     shortDescription: '16-inch electric balance bike with twist throttle and 3 speed modes for children learning two-wheel coordination. 20V system. Ships Australia-wide from Sydney.',
-    description: 'Get the little ones rippin’ early on the GASGAS MC-E 1.16. Robust aluminium construction and pneumatic knobby tyres.',
+    description: 'Get the little ones rippin’ early on the GASGAS MC-E 1.16. Robust aluminium frame construction and pneumatic knobby tyres built for dirt and grass.',
   },
   {
     slug: 'gasgas-mc-e-112-balance-bike',
@@ -949,7 +949,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/gasgas-mc-e-112-balance-bike.webp'],
     shortDescription: '12-inch entry-level electric balance bike with low seat height and smooth electric assist for toddlers. 20V system. Dispatched Australia-wide from our Sydney depot.',
-    description: 'The GASGAS MC-E 1.12 provides the safest and most enjoyable entry into the world of motorcycling for toddlers aged 3-5.',
+    description: 'The GASGAS MC-E 1.12 provides the safest and most enjoyable entry into the world of motorcycling for toddlers aged 3-5. Lightweight and easy to handle.',
   },
 
   // 8. KUBERG (5 models)
@@ -1161,7 +1161,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/oset-160-racing.webp'],
     shortDescription: '16-inch junior electric trials bike for riders aged 5-7 with padded bar wrap, dual disc brakes, and full chain guard. 36V system. Ships Australia-wide from Sydney.',
-    description: 'The OSET 16.0 Racing introduces youngsters to obstacle-based riding with confidence, safety, and customizable dials.',
+    description: 'The OSET 16.0 Racing introduces youngsters to obstacle-based trials riding with confidence, safety, and fully customizable power and throttle dials.',
   },
   {
     slug: 'oset-125-racing',
@@ -1187,7 +1187,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/oset-125-racing.webp'],
     shortDescription: '12.5-inch starter trials mini-bike for children aged 3-5 with disc brakes and adjustable speed governor. 24V system. Dispatched Australia-wide from our Sydney depot.',
-    description: 'The OSET 12.5 Racing features real disc brakes front and rear, giving small kids the stopping leverage they need.',
+    description: 'The OSET 12.5 Racing features real disc brakes front and rear, giving small kids the stopping leverage they need on dirt and grass tracks.',
   },
   {
     slug: 'oset-125-eco',
@@ -1213,7 +1213,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/oset-125-eco.webp'],
     shortDescription: 'Entry-level 12.5-inch electric starter bike designed to introduce toddlers to two wheels with maximum simplicity. 24V system. Stocked in Sydney, shipped Australia-wide.',
-    description: 'The OSET 12.5 Eco is an affordable, robust electric bike that teaches young children throttle and brake control.',
+    description: 'The OSET 12.5 Eco is an affordable, robust electric balance bike that teaches young children throttle and brake control in the backyard or on trails.',
   },
 
   // 10. RFN (APOLLO) (5 models)
@@ -1293,7 +1293,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/rfn-warrior-enduro.webp'],
     shortDescription: 'Full-size electric enduro with enlarged 43Ah battery, long-travel inverted forks, and 21-inch front off-road wheel. 74V system. Stocked in Sydney, shipped Australia-wide.',
-    description: 'The RFN Warrior Enduro provides extended outback range and superior rollover clearance on boulders and tree roots.',
+    description: 'The RFN Warrior Enduro provides extended outback range and superior rollover clearance on boulders, tree roots, and rugged Australian bush tracks.',
   },
   {
     slug: 'apollo-rfn-rxf-e-dirt-junior',
@@ -1319,7 +1319,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/apollo-rfn-rxf-e-dirt-junior.webp'],
     shortDescription: 'Junior electric dirt bike with 48V motor, mechanical disc brakes, and race pit-bike styling for kids aged 7-12. Ships Australia-wide from Sydney.',
-    description: 'The Apollo RFN RXF E-Dirt Junior offers true pit-bike styling and solid build quality with zero carburetors to jet.',
+    description: 'The Apollo RFN RXF E-Dirt Junior offers true pit-bike styling and solid build quality with zero carburetors — just charge and ride anywhere.',
   },
   {
     slug: 'apollo-sedna-16-pro-e-balance',
@@ -1345,7 +1345,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/apollo-sedna-16-pro-e-balance.webp'],
     shortDescription: '16-inch alloy e-balance bike with rear disc brake and brushless hub motor for groms aged 5-8. 24V system. Dispatched Australia-wide from our Sydney depot.',
-    description: 'The Apollo Sedna 16 Pro provides the perfect introductory balance experience with reliable brushless motor assist.',
+    description: 'The Apollo Sedna 16 Pro provides the perfect introductory balance experience with reliable brushless motor assist for young Australian riders.',
   },
 
   // 11. ARCTIC LEOPARD (5 models)
@@ -1425,7 +1425,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/arctic-leopard-xt-600.webp'],
     shortDescription: 'Agile 72V 12kW electric trail enduro with 40Ah battery pack, forged aluminum frame, and multi-tier regenerative braking. Dispatched Australia-wide from our Sydney depot.',
-    description: 'The XT 600 provides supreme agility through tight forest singletrack and rocky creek beds.',
+    description: 'The Arctic Leopard XT 600 provides supreme agility through tight forest singletrack and rocky creek beds with its powerful 80V torque motor and long-travel suspension.',
   },
   {
     slug: 'arctic-leopard-xe-cheetah-youth',
@@ -1451,7 +1451,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/arctic-leopard-xe-cheetah-youth.webp'],
     shortDescription: 'Youth electric dirt bike with 4kW motor, hydraulic disc brakes, and progressive throttle for fast-learning teenagers. 48V system. Stocked in Sydney, shipped Australia-wide.',
-    description: 'The XE Cheetah Youth offers real enduro feel in a reduced scale designed for teenage off-road riders.',
+    description: 'The Arctic Leopard XE Cheetah Youth offers real enduro feel in a reduced scale designed for teenage off-road riders tackling Australian bush tracks.',
   },
   {
     slug: 'arctic-leopard-xe-road-edition',
@@ -1531,7 +1531,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/stacyc-18edrive.webp'],
     shortDescription: '18-inch electric balance bike for riders aged 8-10 with brushless 36V power and hydraulic rear brake. Stocked in Sydney, shipped Australia-wide.',
-    description: 'The 18eDRIVE fills the gap for fast-growing groms ready to tackle aggressive pump tracks and dirt jumps.',
+    description: 'The STACYC 18eDRIVE fills the gap for fast-growing groms ready to tackle aggressive pump tracks, dirt jumps, and backyard obstacles.',
   },
   {
     slug: 'stacyc-16edrive-brushless',
@@ -1557,7 +1557,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/stacyc-16edrive-brushless.webp'],
     shortDescription: '16-inch high-output brushless electric balance bike for kids aged 5-7 with 20% more low-end torque. 20V system. Ships Australia-wide from Sydney.',
-    description: 'The brushless edition of the iconic 16eDRIVE gives groms immediate power out of berms and over dirt rollers.',
+    description: 'The brushless edition of the iconic STACYC 16eDRIVE gives groms immediate throttle response out of berms, over dirt rollers, and around backyard tracks.',
   },
   {
     slug: 'stacyc-12edrive',
@@ -1583,7 +1583,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/stacyc-12edrive.webp'],
     shortDescription: '12-inch starter electric balance bike for toddlers aged 3-5 with 3 progressive power modes. 20V system. Dispatched Australia-wide from our Sydney depot.',
-    description: 'The original STACYC 12eDRIVE revolutionized how kids learn to ride by replacing training wheels with throttle control.',
+    description: 'The original STACYC 12eDRIVE revolutionized how kids learn to ride by replacing training wheels with intuitive throttle control and real balance skills.',
   },
   {
     slug: 'stacyc-16edrive-standard',
@@ -1609,7 +1609,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/stacyc-16edrive-standard.webp'],
     shortDescription: '16-inch standard brushed electric balance bike for riders aged 5-7 with aluminium TIG-welded frame. 20V system. Stocked in Sydney, shipped Australia-wide.',
-    description: 'Reliable and easy to maintain, the standard 16eDRIVE provides hours of backyard fun while teaching core balance skills.',
+    description: 'Reliable and easy to maintain, the STACYC standard 16eDRIVE provides hours of backyard fun while teaching core balance and throttle skills to young riders.',
   },
 
   // 13. THUMPSTAR (5 models)
@@ -1689,7 +1689,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/thumpstar-tse-16.webp'],
     shortDescription: '16-inch kids electric balance bike with rear disc brake, quick-release battery, and lightweight alloy frame. 24V system. Stocked in Sydney, shipped Australia-wide.',
-    description: 'An affordable, high-fun balance bike for children aged 5-8 with durable components and Australian warranty support.',
+    description: 'An affordable, high-fun electric balance bike for children aged 5-8 with durable components and Australian warranty support. Great first e-bike for kids.',
   },
   {
     slug: 'thumpstar-tse-12l',
@@ -1715,7 +1715,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/thumpstar-tse-12l.webp'],
     shortDescription: '12-inch entry-level electric balance bike with low standover height for toddlers aged 3-5. 18V system. Ships Australia-wide from Sydney. Stocked in Sydney, shipped Australia-wide.',
-    description: 'The Thumpstar TSE 12L introduces toddlers to powered two-wheel balance safely and smoothly.',
+    description: 'The Thumpstar TSE 12L introduces toddlers to powered two-wheel balance safely and smoothly with a lightweight frame and adjustable speed limiter.',
   },
   {
     slug: 'thumpstar-z4-electric-offroad',
@@ -1741,7 +1741,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/thumpstar-z4-electric-offroad.webp'],
     shortDescription: 'Intermediate youth electric dirt bike featuring 2.5kW brushless motor and inverted front forks. 48V system. Dispatched Australia-wide from our Sydney depot.',
-    description: 'The Thumpstar Z4 Electric Offroad offers a smooth transition from mini-bikes into full-size dirt riding.',
+    description: 'The Thumpstar Z4 Electric Offroad offers a smooth transition from mini-bikes into full-size dirt riding with real suspension and disc brakes.',
   },
 
   // 14. UBCO (5 models)
@@ -1821,7 +1821,7 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/ubco-2x2-hunt-special-edition.webp'],
     shortDescription: 'Silent stealth AWD utility bike with matte green camouflage livery, gun scabbard mounts, and heavy cargo racks. 52V Dual Motor (AWD) system.',
-    description: 'Designed for silent wildlife conservation, hunting, and remote station pest management with zero engine sound.',
+    description: 'Designed for silent wildlife conservation, hunting, and remote station pest management with zero engine sound. Features camo paint and accessory racks.',
   },
   {
     slug: 'ubco-2x2-short-wheelbase-compact',
@@ -1847,6 +1847,6 @@ export const EBIKES_DATA = [
     },
     images: ['/images/products/ubco-2x2-short-wheelbase-compact.webp'],
     shortDescription: 'Compact short-wheelbase AWD farm bike for tight sheds, horse arenas, and easy transport in utes and trailers. 52V Dual Motor (AWD) system. Stocked in Sydney, shipped Australia-wide.',
-    description: 'A lighter, more compact version of UBCO’s dual-motor platform designed for tight spaces and quick paddock hops.',
+    description: "A lighter, more compact version of UBCO’s dual-motor 2X2 platform designed for tight spaces, quick paddock hops, and urban utility commuting.",
   },
 ];

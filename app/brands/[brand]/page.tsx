@@ -138,9 +138,6 @@ export async function generateMetadata({ params }: BrandPageProps): Promise<Meta
       url: `https://${SITE.domain}/brands/${brand.slug}/`,
       images: [{ url: brand.image }],
     },
-    other: {
-      'og:updated_time': new Date().toISOString(),
-    },
   };
 }
 

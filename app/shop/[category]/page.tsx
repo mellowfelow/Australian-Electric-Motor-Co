@@ -272,9 +272,6 @@ export async function generateMetadata({ params }: CategoryPageProps) {
       description,
       images: [category?.image || '/images/home/hero-1.webp'],
     },
-    other: {
-      'og:updated_time': new Date().toISOString(),
-    },
   };
 }
 

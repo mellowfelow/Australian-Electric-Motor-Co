@@ -14,9 +14,6 @@ export const metadata: Metadata = withOpenGraph({
   alternates: {
     canonical: `https://${SITE.domain}/faq/`,
   },
-  other: {
-    'og:updated_time': new Date().toISOString(),
-  },
 }, '/faq/');
 
 export default function FAQPage() {

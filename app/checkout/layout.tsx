@@ -9,7 +9,6 @@ export const metadata: Metadata = {
   description: 'Complete your electric dirt bike order — delivery details, payment method and Pay in 4.',
   alternates: { canonical: `https://${SITE.domain}/checkout/` },
   robots: { index: false, follow: true },
-  other: { 'og:updated_time': new Date().toISOString() },
 };
 
 export default function CheckoutLayout({ children }: { children: React.ReactNode }) {
