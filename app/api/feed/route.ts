@@ -12,7 +12,7 @@ function escapeXml(str: string): string {
 }
 
 function mapGoogleCategory(product: any): string {
-  if (product.isBike) return 'Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Motorcycles &amp; Scooters';
+  if (product.isBike) return 'Sporting Goods &gt; Outdoor Recreation &gt; Cycling &gt; Electric Bicycles';
   const cat = product.category || '';
   if (cat.includes('battery') || cat.includes('charger')) return 'Vehicles &amp; Parts &gt; Vehicle Parts &amp; Accessories &gt; Motor Vehicle Parts &gt; Motor Vehicle Power &amp; Electrical Systems &gt; Motor Vehicle Batteries';
   if (cat.includes('helmet')) return 'Sporting Goods &gt; Outdoor Recreation &gt; Cycling &gt; Bicycle Helmets';
@@ -31,7 +31,8 @@ export async function GET() {
   const domain = `https://${SITE.domain}`;
 
   const items = PRODUCTS.map((p: any) => {
-    const link = `${domain}/products/${p.slug}/`;
+    const categorySlug = p.isBike ? p.category : (p.parentCategory || p.category || 'shop');
+    const link = `${domain}/shop/${categorySlug}/${p.slug}/`;
     const imageUrl = p.images?.[0]
       ? `${domain}${p.images[0]}`
       : '';
@@ -51,7 +52,7 @@ export async function GET() {
         : `<g:shipping><g:country>AU</g:country><g:service>Standard Shipping</g:service><g:price>${SHOP.shippingFee.toFixed(2)} AUD</g:price></g:shipping>`;
 
     return `  <item>
-    <g:id>${escapeXml(p.slug)}</g:id>
+    <g:id>${escapeXml(p.slug.slice(0, 50))}</g:id>
     <g:title>${title}</g:title>
     <g:description>${desc}</g:description>
     <g:link>${link}</g:link>
